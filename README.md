@@ -61,5 +61,18 @@ they keep their starting font size, and long text in them can overflow or be cli
 
 ## Licence
 
-The HTML is MIT licensed (see `LICENSE`). The fonts keep their own licences (SIL Open Font License or Apache 2.0),
-next to each font in `fonts/`. The sample data is made up.
+The HTML is MIT licensed (see `LICENSE`). The sample data is made up.
+
+The fonts in `fonts/` aren't covered by the MIT licence. Each keeps its own, in the file next to it:
+
+| Font | Licence | File |
+|---|---|---|
+| Great Vibes | SIL Open Font License 1.1 | `GreatVibes-OFL.txt` |
+| Lato | SIL Open Font License 1.1 | `Lato-OFL.txt` |
+| Liberation Sans | SIL Open Font License 1.1 | `LiberationSans-LICENSE.txt` |
+| Liberation Serif | SIL Open Font License 1.1 | `LiberationSerif-LICENSE.txt` |
+| Open Sans | Apache License 2.0 | `OpenSans-LICENSE.txt` |
+| Poppins | SIL Open Font License 1.1 | `Poppins-OFL.txt` |
+| Public Sans | SIL Open Font License 1.1 | `PublicSans-OFL.txt` |
+| Roboto | Apache License 2.0 | `Roboto-LICENSE.txt` |
+| Roboto Mono | Apache License 2.0 | `RobotoMono-LICENSE.txt` |
